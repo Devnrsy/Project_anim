@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>The Wibu Search Engine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>The Wibu Search Engine</h1>
+
+      <form id="search-form">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Cari anime favoritmu..."
+        />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <main>
+      <p id="loading" style="display: none">Sedang mencari...</p>
+
+      <div id="anime-list" class="grid-container"></div>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
